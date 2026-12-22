@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Tests
+        run: python run_all.py
+      - name: Demos run from a clean checkout
+        run: |
+          (cd transfer-check && python -m transfer_check > /dev/null)
+          (cd promo-assistant && python -m promo_assistant > /dev/null)
+          (cd kpi-pipeline && python -m kpi_pipeline > /dev/null)
+          (cd support-triage && python -m triage > /dev/null)
+          (cd crypto-research && python -m research > /dev/null)
