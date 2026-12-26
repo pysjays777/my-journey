@@ -4,7 +4,7 @@
 
 ![KPI dashboard built from four weeks of made-up requests](docs/kpi-dashboard.png)
 
-Turns a messy stream of team requests into daily KPI tables a dashboard can read. At work my version runs on Python, the Drive and Sheets APIs, Apps Script and Looker Studio. This is a clean-room version with made-up data.
+Turns a messy stream of team requests into daily KPI tables a dashboard can read. At work my version runs on Python, the Drive and Sheets APIs and Apps Script, with Google Sheets pivot tables for the reporting view. This is a clean-room version with made-up data.
 
 ## What it handles
 
