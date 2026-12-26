@@ -20,7 +20,7 @@ Each project is a small, tested Python package with its own README and a chart d
 ## Highlights
 
 - **Transfer Check** is rolled out in my team and has been checked against **360+ promotion IDs**.
-- **The promotion assistant** cut a multi-step lookup from **1 to 2 hours to about 5 minutes**.
+- **The promotion assistant**, in beta at work, cut a multi-step lookup from **1 to 2 hours to about 5 minutes**.
 - **37 automated tests** run on every push across Python 3.10, 3.11 and 3.12.
 - **No dependencies** for the demos: clone and run with plain Python.
 
@@ -29,7 +29,7 @@ Each project is a small, tested Python package with its own README and a chart d
 | | Project | Problem it solves | Built with |
 |---|---|---|---|
 | <img src="transfer-check/docs/price-risk.png" width="180"> | **[Transfer Check](transfer-check/)**<br><sub>Risk control · Production at work</sub> | A wrong promo price can sell stock at a loss within minutes. Four gates catch it: file vs sheet, price-risk scoring, team-lead hold and release with an audit log, live vs approved. | Python · Apps Script in production |
-| <img src="promo-assistant/docs/tool-calls.png" width="180"> | **[Promotion assistant](promo-assistant/)**<br><sub>AI agent · Production at work</sub> | Answers "is this shop in a promotion, who owns it, what's the price?" The model only proposes tool calls; code decides what runs, so restricted prices need an access check. | Python · LLM tool use |
+| <img src="promo-assistant/docs/tool-calls.png" width="180"> | **[Promotion assistant](promo-assistant/)**<br><sub>AI agent · Beta at work</sub> | Answers "is this shop in a promotion, who owns it, what's the price?" The model only proposes tool calls; code decides what runs, so restricted prices need an access check. | Python · LLM tool use |
 | <img src="kpi-pipeline/docs/kpi-dashboard.png" width="180"> | **[KPI reporting pipeline](kpi-pipeline/)**<br><sub>Data pipeline · Production at work</sub> | Messy request logs become daily KPIs: deduped by ticket, safe to re-run, mixed date formats handled, bad rows set aside with a reason. | Python · Sheets/Drive APIs · Looker Studio in production |
 | <img src="support-triage/docs/triage-day.png" width="180"> | **[Support triage](support-triage/)**<br><sub>AI pipeline · Side project</sub> | Customers write in bursts. Each burst is analysed once, small talk is skipped, and the model's answer is checked in code before a ticket opens. | Python · Claude API interface |
 | <img src="crypto-research/docs/research-terminal.png" width="180"> | **[Crypto research terminal](crypto-research/)**<br><sub>Analytics · Side project</sub> | Signals must pass a risk gate before any paper trade: 1% risk cap, daily loss limit, cooldown. No real orders, ever. | Python · React in the full version |

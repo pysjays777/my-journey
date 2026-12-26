@@ -4,7 +4,7 @@
 
 ![Tool calls the model asked for, and which ones code let run](docs/tool-calls.png)
 
-A chat assistant for promotion questions: *is this shop in a promotion, who owns it, what's the price, can you remind the owner?* At work I built and run the real one, and it cut a multi-step lookup from 1 to 2 hours to about 5 minutes. This is a clean-room version: new code, made-up shops, people and prices.
+A chat assistant for promotion questions: *is this shop in a promotion, who owns it, what's the price, can you remind the owner?* At work I built and run the real one, now in beta, and it cut a multi-step lookup from 1 to 2 hours to about 5 minutes. This is a clean-room version: new code, made-up shops, people and prices.
 
 ## The idea
 
